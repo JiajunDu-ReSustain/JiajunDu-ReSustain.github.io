@@ -11,8 +11,8 @@ website:
   repo-actions: [edit, issue]
   
   page-footer:
-    right: |
-      使用 [Quarto](https://quarto.org/) 构建<br>
+    center: |
+      © 2026 杜佳俊 · 使用 [Quarto](https://quarto.org/) 构建
   
   navbar:
     background: "#1B3A5C"

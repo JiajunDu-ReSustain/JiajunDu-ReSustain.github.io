@@ -1,82 +1,47 @@
 /*-- scss:defaults --*/
 
-/* 主题颜色定义 */
-$theme-black: #4c4c4c;
-$theme-white: white;
-$theme-grey: #e9ecef;
-
-$theme-purple3: #88398A;
-$theme-purple4: #9d709e;
-$theme-purple5: #562457;
-$theme-purplebrown1: #b996a4;
-$theme-purplebrown2: #7c6c84;
-$theme-darkcoffee1: #570e06;
-$theme-darkcoffee2: #78504b;
-$theme-darkcoffee3: #632e0d;
-$theme-milkcoffee0: #f2ece3;
-$theme-milkcoffee3: #cca79f;
-$theme-milkcoffee2: #b98f68;
-$theme-milkcoffee1: #9e736a;
-$theme-mocha1: #7f2606;
-$theme-mocha2: #9a4c28;
-$theme-mocha3: #b46939;
-$theme-orange: #f9af11;
-$theme-pumpkin: #d05808;
-$theme-darkgreen1: #355E3B;
-$theme-darkgreen2: #445740;
-
-/* 新增红色变量定义 */
-$red: #ff0000; /* 定义红色变量 */
-$blue: #0000ff;  /* 定义蓝色变量 */
+/* ===== 全站色板：藏青学术蓝 =====
+   主色藏青用于导航栏、标题、强调元素；
+   正文链接为统一的学术蓝，悬停加深，不再变色相；
+   金色仅作点缀（导航高亮、悬停细节）。 */
+$primary: #1B3A5C;           /* 主色：藏青 */
+$primary-dark: #142C47;      /* 主色加深：悬停/强调 */
+$link-academic: #2E5F8A;     /* 正文链接：学术蓝 */
+$accent-gold: #E8B84B;       /* 点缀金：深色底上的高亮（导航栏） */
+$accent-gold-deep: #C9A227;  /* 点缀金：浅色底上的细节 */
+$text-main: #24292F;         /* 正文：近黑深灰 */
+$text-muted: #6B7280;        /* 次要文字：中灰 */
+$bg-soft: #F4F6F9;           /* 浅灰蓝背景：News 卡片、行内代码底 */
+$border-soft: #D9DFE7;       /* 浅边框 */
 
 /* 主要背景和字体颜色 */
-$body-bg: $theme-white;
-$body-color: $theme-darkcoffee1; /* 正文字体颜色 */
-$headings-color: $theme-milkcoffee2; /* 标题字体颜色 */
-$link-color: $red; /* 默认超链接颜色 */
+$body-bg: #ffffff;
+$body-color: $text-main;
+$headings-color: $primary;
+$link-color: $link-academic;
+$link-hover-color: $primary-dark;
+$link-decoration: none;
+$link-hover-decoration: underline;
 
-/* 代码样式 */
-$code-color: $theme-mocha2; /* 代码文本颜色 */
-$code-bg: $theme-milkcoffee0; /* 代码背景颜色 */
-$code-block-bg-alpha: -0.8; /* 代码块背景的透明度 */
-$background-color: $theme-milkcoffee0; /* 页面背景色 */
+/* 行内代码样式 */
+$code-color: $primary-dark;
+$code-bg: $bg-soft;
 
 /* 导航栏 */
-$navbar-bg: #1B3A5C; /* 导航栏背景颜色：墨水蓝 */
-$navbar-fg: #ffffff; /* 导航栏文字颜色：白色 */
-$navbar-hl: #E8B84B; /* 导航栏链接激活颜色：金珀色 */
+$navbar-bg: $primary;
+$navbar-fg: #ffffff;
+$navbar-hl: $accent-gold;
 
-/* 提示框颜色 */
-$callout-color-note: $theme-darkgreen2; /* 提示框的注释颜色 */
-$callout-color-tip: $theme-darkgreen1; /* 提示框的小贴士颜色 */
+/* 字体：系统字体栈 + 中文字体栈（无外部字体请求，中英文观感一致） */
+$font-family-sans-serif: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial,
+  "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+$font-family-monospace: SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace;
 
-/* 字体设置 */
-@import 'https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible&display=swap';
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;1,400;1,600&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Source+Code_Pro&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Inconsolata&family=Lato&family=Yanone+Kaffeesatz&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=PT+Serif&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Cabin&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Prompt&display=swap');
-
-$font-family-sans-serif: 'Lato', sans-serif; /* 无衬线字体 */
-$font-family-monospace: 'Source Code Pro', monospace; /* 等宽字体 */
-$font-poppins: 'Poppins', sans-serif; 
-$font-pt: 'PT Serif', sans-serif;
-$font-cabin: 'Cabin', sans-serif;
-$font-montserrat: 'Montserrat', sans-serif;
-$font-prompt: 'Prompt', sans-serif;
-
-$font-size-root: 16px; /* 根字体大小 */
-
-/* 链接颜色 */
-$link-color: $red; /* 链接的颜色为红色 */
-$link-hover-color: $blue; /* 链接悬停时的颜色 */
+$font-size-root: 16px;
 
 /*-- scss:rules --*/
 
-/* 导航栏样式 */
+/* ===== 导航栏 ===== */
 .navbar {
   color: #ffffff;
 }
@@ -84,6 +49,7 @@ $link-hover-color: $blue; /* 链接悬停时的颜色 */
 .navbar-title,
 .navbar-title a {
   color: #ffffff !important;
+  font-weight: 600;
 }
 
 .navbar-nav .nav-link {
@@ -92,19 +58,43 @@ $link-hover-color: $blue; /* 链接悬停时的颜色 */
 
 .navbar-nav .nav-link.active,
 .navbar-nav .nav-link:hover {
-  color: #E8B84B !important;
+  color: $accent-gold !important;
 }
 
-/* 页面内容区域：加宽整体宽度，减少两侧留白 */
+/* 语言切换按钮：小徽章样式，与其他导航项垂直居中对齐 */
+#language-switcher {
+  display: flex;
+  align-items: center;
+}
+
+#language-switcher .nav-link {
+  display: inline-block;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  padding: 0 0.7rem !important;
+  margin-left: 0.45rem;
+  font-weight: 600;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 999px;
+  color: #ffffff !important;
+}
+
+#language-switcher .nav-link:hover {
+  background: $accent-gold;
+  border-color: $accent-gold;
+  color: $primary !important;
+}
+
+/* ===== 页面宽度：收窄以获得舒适行宽 ===== */
 .quarto-about-trestles {
-  max-width: 1400px !important;
+  max-width: 1150px !important;
 }
 
 .page-columns.page-content {
-  max-width: 1400px !important;
+  max-width: 1150px !important;
 }
 
-/* 主页英雄区域布局：左侧照片区30%，右侧内容区70% */
+/* ===== 首页英雄区布局：左照片 30%，右内容 70% ===== */
 .quarto-about-trestles .about-entity {
   flex: 0 0 30% !important;
 }
@@ -113,77 +103,127 @@ $link-hover-color: $blue; /* 链接悬停时的颜色 */
   flex: 0 0 70% !important;
 }
 
-/* 1. 正文行间距和字体颜色调整 */
+/* 照片：圆角矩形 + 细边框相框感 */
+.quarto-about-trestles .about-entity img {
+  border: 1px solid $border-soft;
+  padding: 4px;
+  background: #ffffff;
+}
+
+/* 联系方式胶囊按钮：藏青描边，悬停反色 */
+.quarto-about-trestles .about-links .about-link,
+.quarto-about-trestles .about-links a {
+  color: $primary;
+  border: 1px solid $border-soft;
+  background: #ffffff;
+}
+
+.quarto-about-trestles .about-links .about-link:hover,
+.quarto-about-trestles .about-links a:hover {
+  background: $primary;
+  color: #ffffff;
+  border-color: $primary;
+  text-decoration: none;
+}
+
+/* ===== 正文排版 ===== */
 body {
-  line-height: 1.7; /* 正文的行间距设置为 1.7 */
-  color: #000000; /* 正文字体颜色为黑色 */
+  line-height: 1.7;
+  color: $text-main;
 }
 
-/* 2. 列表项的行间距调整 */
 ul, ol {
-  line-height: 1.7; /* 列表项的行间距设置为 1.7 */
+  line-height: 1.7;
 }
 
-/* 3. 超链接颜色和悬停颜色调整 */
-a {
-  color: #0066cc; /* 超链接的颜色设置为蓝色 */
-  text-decoration: none; /* 去除默认的下划线 */
+/* 列表项之间留一点呼吸感 */
+li {
+  margin-block: 0.25em;
 }
 
-a:hover {
-  color: #006400; /* 悬停时的颜色设置为深绿色 */
-}
-
-/* 4. 代码样式高亮调整，背景为浅灰色，github 风格 */
-code {
-  color: #d63384; /* 代码文本的颜色，使用 GitHub 风格的红色 */
-  background-color: #f5f5f5; /* 代码块的背景色为浅灰色 */
-  padding: 2px 4px; /* 增加内边距，使代码更加突出 */
-  border-radius: 3px; /* 为代码块添加圆角 */
-  font-family: Consolas, 'Courier New', monospace; /* 设置字体为等宽字体 */
-}
-
-/* 标题样式 */
+/* 标题：统一藏青 + 系统字体栈 */
 h1 {
-  color: $theme-darkcoffee3;
-  font-family: $font-pt;
-  font-size: 40px;
+  color: $primary;
+  font-size: 1.9rem;
+  font-weight: 700;
 }
 
 h2 {
-  color: $theme-darkcoffee3;
-  font-family: $font-pt;
-  font-size: 30px;
+  color: $primary;
+  font-size: 1.45rem;
+  font-weight: 600;
 }
 
-h3, h4 {
-  color: $theme-mocha1;
-  font-family: $font-pt;
+h3 {
+  color: $primary;
+  font-size: 1.2rem;
+  font-weight: 600;
 }
 
 h4 {
-  color: $theme-darkgreen1;
+  color: $primary-dark;
+  font-weight: 600;
 }
 
-/* 代码块和推送样式 */
-.render-commit-push {
-  padding: 0.5em 0.5em 0em 3em;
-  margin-top: 5px;
-  margin-bottom: 5px;
-  background: #f8f8f8 5px center/3em no-repeat;
-  border-top: 1px solid #5B888C;
-  border-bottom: 1px solid #5B888C;
-  background-size: 2em;
-  background-position: 0.5em 0.5em;
+/* ===== News 动态栏：浅灰底 + 左侧藏青竖线（Baker 式新闻流） ===== */
+.news-list ul {
+  list-style: none;
+  padding-left: 0;
+  margin-left: 0;
 }
 
-.pull {
-  padding: 0.5em 0.5em 0em 3em;
-  margin-top: 5px;
-  margin-bottom: 5px;
-  background: #f8f8f8 5px center/3em no-repeat;
-  border-top: 1px solid #E0A890;
-  border-bottom: 1px solid #E0A890;
-  background-size: 1em;
-  background-position: 1em 0.5em;
+.news-list li {
+  background: $bg-soft;
+  border-left: 3px solid $primary;
+  border-radius: 0 6px 6px 0;
+  padding: 0.5rem 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+/* 奖项/条目年份前置：灰字定宽对齐 */
+.award-year {
+  display: inline-block;
+  min-width: 3.4em;
+  color: $text-muted;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ===== 论文页 DOI / PDF 徽章：藏青描边小按钮，悬停反色 ===== */
+a.pub-badge {
+  display: inline-block;
+  font-size: 0.75em;
+  font-weight: 600;
+  line-height: 1.5;
+  padding: 0.05em 0.65em;
+  margin-right: 0.3rem;
+  vertical-align: middle;
+  border: 1px solid $primary;
+  border-radius: 4px;
+  color: $primary;
+  background: transparent;
+}
+
+a.pub-badge:hover {
+  background: $primary;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* 学者主页链接小图标：灰色低调，Baker 式"灰色图标 + 蓝色文字" */
+.profile-icon {
+  color: $text-muted;
+  font-size: 0.95em;
+  margin-right: 0.25em;
+}
+
+/* ===== 右侧目录：子级始终展开显示 ===== */
+#TOC ul.collapse {
+  display: block !important;
+}
+
+/* ===== 页脚：一行式收尾 ===== */
+.nav-footer {
+  font-size: 0.85rem;
+  color: $text-muted;
 }

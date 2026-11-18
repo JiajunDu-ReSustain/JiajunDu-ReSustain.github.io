@@ -11,8 +11,8 @@ website:
   repo-actions: [edit, issue]
   
   page-footer:
-    right: |
-      Made with [Quarto](https://quarto.org/)<br>
+    center: |
+      © 2026 Jiajun Du · Built with [Quarto](https://quarto.org/)
   
   navbar:
     background: "#1B3A5C"
