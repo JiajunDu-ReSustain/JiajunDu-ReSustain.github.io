@@ -33,6 +33,7 @@ about:
 ## 近期动态
 
 ::: {.news-list}
+-   **2026.12** 论文 "Towards cleaner deep excavation: Life cycle sustainability assessment and improvement strategies for a fabricated beam string steel support technology" 发表于 [*Tunnelling and Underground Space Technology*](https://doi.org/10.1016/j.tust.2026.108384)
 -   **2026** 论文 "Multi-scale autoregressive prediction method for structural seismic response integrating stationary wavelet transform and transformer" 被 [*Structures*](https://doi.org/10.1016/j.istruc.2026.113507) 接收
 -   **2026** 论文 "Graph neural network-enhanced recursive LSTM for bidirectional seismic response prediction of steel framed structures" 被 [*Structures*](https://doi.org/10.1016/j.istruc.2026.112142) 接收
 -   **2026** 论文 "Risk-informed embodied-carbon compliance of new construction buildings" 被 [*Engineering Structures*](https://doi.org/10.1016/j.engstruct.2026.123066) 接收

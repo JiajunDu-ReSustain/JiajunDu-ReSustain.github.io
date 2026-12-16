@@ -33,6 +33,7 @@ My research interest includes hazard-resilient and sustainability-informed asses
 ## News
 
 ::: {.news-list}
+-   **2026.12** Paper "Towards cleaner deep excavation: Life cycle sustainability assessment and improvement strategies for a fabricated beam string steel support technology" published in [*Tunnelling and Underground Space Technology*](https://doi.org/10.1016/j.tust.2026.108384)
 -   **2026** Paper "Multi-scale autoregressive prediction method for structural seismic response integrating stationary wavelet transform and transformer" accepted by [*Structures*](https://doi.org/10.1016/j.istruc.2026.113507)
 -   **2026** Paper "Graph neural network-enhanced recursive LSTM for bidirectional seismic response prediction of steel framed structures" accepted by [*Structures*](https://doi.org/10.1016/j.istruc.2026.112142)
 -   **2026** Paper "Risk-informed embodied-carbon compliance of new construction buildings" accepted by [*Engineering Structures*](https://doi.org/10.1016/j.engstruct.2026.123066)

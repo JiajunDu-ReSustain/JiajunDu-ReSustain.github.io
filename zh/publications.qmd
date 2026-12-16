@@ -9,6 +9,8 @@ editor: visual
 
 ### 可持续性
 
+-   Shan, L., Wang, W., **Du, J.**, Huang, W. Towards cleaner deep excavation: Life cycle sustainability assessment and improvement strategies for a fabricated beam string steel support technology. **Tunnelling and Underground Space Technology**, 2027. [DOI](https://doi.org/10.1016/j.tust.2026.108384){.pub-badge} [PDF](https://JiajunDu-ReSustain.github.io/pdf/TUST2027-Life-cycle-sustainability-assessment-beam-string-steel-support.pdf){.pub-badge}
+
 -   **Du, J.**, Wang, W., Lou, T., Toma, C. Risk-informed embodied-carbon compliance of new construction buildings: A probabilistic framework integrating seismic risk and dynamic decarbonization-consistent limits. **Engineering Structures**, 2026. [DOI](https://doi.org/10.1016/j.engstruct.2026.123066){.pub-badge} [PDF](https://JiajunDu-ReSustain.github.io/pdf/ES2026-Risk-informed-embodied-carbon-compliance.pdf){.pub-badge}
 
 -   单兰棋，王伟，**杜佳俊**，黄炜，阴光华. 深基坑张弦梁钢桁架支撑体系可持续性优化与全生命周期概率评估. **东南大学学报（自然科学版）**，2026，56（11）：1549-1556. [链接](https://d.wanfangdata.com.cn/periodical/dndxxb202611005){.pub-badge} [PDF](https://JiajunDu-ReSustain.github.io/pdf/SEU2026-Beam-string-steel-strut-systems.pdf){.pub-badge}
